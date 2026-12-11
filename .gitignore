@@ -1,0 +1,22 @@
+# Machine-specific and secret files (never commit)
+local.properties
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+
+# Build output and caches
+build/
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.zip
+
+# IDE
+.idea/
+*.iml
+.DS_Store
