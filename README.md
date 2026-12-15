@@ -2,7 +2,7 @@
 
 An Android app where people report items they have lost or found. Users browse and search reports, save favourites and pin the place on a map. When a "found" report matches an earlier "lost" report, the app notifies the user.
 
-Individual final project for a university Android development course, written in Kotlin with Android Studio.
+Final project for a university Android development course, developed collaboratively with Ahmad Magdy Rashad using Kotlin and Android Studio.
 
 ## Features
 
@@ -50,6 +50,14 @@ Firebase configuration and API keys are supplied locally and are not part of the
    ```
 4. *(Optional, for Google Sign-In)* Replace `YOUR_WEB_CLIENT_ID_HERE` in `app/src/main/res/values/strings.xml` with the web client ID of your Firebase project.
 5. Open the project in Android Studio and run it, or run `./gradlew assembleDebug`.
+
+## Contributors
+
+- **Marwan Mshati** – Co-developer
+- **Ahmad Magdy Rashad** – Co-developer
+
+This project was developed collaboratively as part of a university Android development course.
+
 
 ## Licence
 
